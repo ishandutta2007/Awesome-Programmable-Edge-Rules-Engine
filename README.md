@@ -39,7 +39,7 @@ The **Programmable Edge Rules Engine** market spans two distinct but converging 
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | ⭐ Stars | Category | Description |
+| Project | ⭐ GitHub_Stars | Category | Description |
 |---------|---------|----------|-------------|
 | **[Traefik](https://github.com/traefik/traefik)** | [![Stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers) **66,049** | Edge Proxy / Ingress | Cloud-native application proxy with dynamic configuration, Let's Encrypt, middleware pipeline for auth, rate-limiting, buffering, and custom plugins. Runs at the edge/L7. |
 | **[Caddy](https://github.com/caddyserver/caddy)** | [![Stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers) **80,189** | Edge Proxy / Web Server | Modern web server with automatic HTTPS, CEL-based matchers, and extensible middleware. Excellent for edge termination with programmable rules. |
@@ -82,7 +82,7 @@ The **Programmable Edge Rules Engine** market spans two distinct but converging 
 
 1. **Fork** the repo.
 2. **Add/edit entries** in `README.md` (follow existing table format).
-3. **Include**: name, link, 1–2 sentence description, category, pricing, free tier, company size (for SaaS), stars (for OSS).
+3. **Include**: name, link, 1–2 sentence description, category, pricing, free tier, company size (for SaaS), GitHub_Stars (for OSS).
 4. **Submit PR** with a short explanation.
 
 ⭐ **Star the repo if you find it useful!**
